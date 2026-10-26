@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Headphones",
+      "price": 1499,
+      "category": "Electronics",
+      "image": "https://placehold.co/400x300?text=Headphones",
+      "description": "Enjoy clear sound and comfortable listening."
+    },
+    {
+      "id": "2",
+      "name": "Smart Watch",
+      "price": 2499,
+      "category": "Electronics",
+      "image": "https://placehold.co/400x300?text=Smart+Watch",
+      "description": "Track your daily activity with a stylish watch."
+    },
+    {
+      "id": "3",
+      "name": "Running Shoes",
+      "price": 1999,
+      "category": "Fashion",
+      "image": "https://placehold.co/400x300?text=Shoes",
+      "description": "Lightweight shoes for everyday comfort."
+    },
+    {
+      "id": "4",
+      "name": "Travel Backpack",
+      "price": 999,
+      "category": "Accessories",
+      "image": "https://placehold.co/400x300?text=Backpack",
+      "description": "A practical backpack for work and travel."
+    },
+    {
+      "id": "5",
+      "name": "Bluetooth Speaker",
+      "price": 1299,
+      "category": "Electronics",
+      "image": "https://placehold.co/400x300?text=Speaker",
+      "description": "Enjoy your favourite music wherever you go."
+    },
+    {
+      "id": "6",
+      "name": "Classic T-Shirt",
+      "price": 599,
+      "category": "Fashion",
+      "image": "https://placehold.co/400x300?text=T-Shirt",
+      "description": "A simple, comfortable T-shirt for everyday wear."
+    }
+  ]
+}
